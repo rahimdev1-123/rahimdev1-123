@@ -39,10 +39,14 @@ Client project, in development. Next.js, TypeScript, PostgreSQL. Private code.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kinetra-dark.svg"><img src="assets/kinetra-light.svg" width="100%" alt="An editing timeline: cut, review, deliver"></picture>
 
-**[Kinetra Studios](https://github.com/rahimdev1-123/kinetra-studios).** Website for a video-editing studio, with a private dashboard to follow each client enquiry. Next.js, Supabase.
+**Kinetra Studios.** Website for a video-editing studio, with a private dashboard to follow each client enquiry. Next.js, Supabase.
 
 </td>
 </tr>
 </table>
 
+The code for both is private.
+
 **Tools I work with:** TypeScript, React, Next.js, PostgreSQL, Supabase, Rust, Python
+
+**Contact:** [abderrahim.bouakaz@his.edu.dz](mailto:abderrahim.bouakaz@his.edu.dz)
